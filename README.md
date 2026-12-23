@@ -4,6 +4,8 @@ Animações de matemática feitas em conversa com um agente de IA. Você explica
 
 Feito para professores. Não é preciso saber programar.
 
+Veja os vídeos no [site](https://ojeffbarbosa.github.io/quadro-vivo/).
+
 ## Começar
 
 1. Instale um agente: [Claude Code](https://code.claude.com/docs) ou [Codex](https://developers.openai.com/codex).
