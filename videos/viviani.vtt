@@ -1,0 +1,53 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.380
+Escolha um ponto dentro de um triângulo equilátero e meça,
+
+00:00:03.380 --> 00:00:07.170
+na perpendicular, a distância dele até cada um dos três lados.
+
+00:00:07.800 --> 00:00:10.690
+Agora leve o ponto para outro lugar.
+
+00:00:10.960 --> 00:00:13.400
+Se uma distância cresce, outra diminui,
+
+00:00:13.400 --> 00:00:15.670
+e a soma das três continua a mesma.
+
+00:00:16.500 --> 00:00:19.730
+Para ver o motivo, ligue o ponto aos três vértices.
+
+00:00:20.320 --> 00:00:23.450
+O triângulo grande fica dividido em três.
+
+00:00:23.780 --> 00:00:27.660
+Olha a base de cada parte: é um lado do triângulo equilátero,
+
+00:00:27.660 --> 00:00:29.810
+então as três bases são iguais.
+
+00:00:30.040 --> 00:00:33.230
+E a altura de cada uma é a distância que você mediu.
+
+00:00:33.460 --> 00:00:37.670
+Juntas, as três áreas completam a área do triângulo grande.
+
+00:00:38.040 --> 00:00:40.910
+A metade do lado aparece em todos os termos.
+
+00:00:41.100 --> 00:00:45.520
+Divida tudo por ela, e o que sobra é a soma das três distâncias,
+
+00:00:45.520 --> 00:00:47.430
+igual à altura do triângulo.
+
+00:00:47.780 --> 00:00:50.540
+A conta não usou a posição do ponto.
+
+00:00:50.540 --> 00:00:53.090
+Por isso, vale para qualquer ponto ali dentro.
+
+00:00:54.300 --> 00:00:56.150
+Esse é o teorema de Viviani.
+

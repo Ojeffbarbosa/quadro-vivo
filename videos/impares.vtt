@@ -1,0 +1,56 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.180
+Some os ímpares, começando do um.
+
+00:00:02.180 --> 00:00:04.360
+Um mais três, quatro.
+
+00:00:04.360 --> 00:00:06.040
+Mais cinco, nove.
+
+00:00:06.040 --> 00:00:08.390
+Mais sete, dezesseis.
+
+00:00:08.620 --> 00:00:10.550
+Só quadrados perfeitos.
+
+00:00:10.660 --> 00:00:12.050
+Será sempre assim?
+
+00:00:12.300 --> 00:00:13.430
+Olha o desenho.
+
+00:00:13.560 --> 00:00:15.470
+O um é um quadradinho.
+
+00:00:15.640 --> 00:00:18.390
+O três abraça o um, e o lado vira dois.
+
+00:00:18.560 --> 00:00:20.530
+Com o cinco, vira três.
+
+00:00:20.860 --> 00:00:23.300
+Agora, um quadrado de qualquer tamanho,
+
+00:00:23.300 --> 00:00:24.560
+de lado n.
+
+00:00:24.560 --> 00:00:28.390
+Para o lado aumentar um, entram n quadradinhos em cima,
+
+00:00:28.440 --> 00:00:30.520
+n ao lado e um no canto.
+
+00:00:30.520 --> 00:00:35.020
+Esse total é sempre o próximo ímpar, porque cada camada tem dois a mais
+
+00:00:35.020 --> 00:00:35.830
+que a anterior.
+
+00:00:36.020 --> 00:00:39.350
+Então cada ímpar completa o próximo quadrado.
+
+00:00:39.500 --> 00:00:42.790
+A soma dos n primeiros ímpares é n ao quadrado.
+

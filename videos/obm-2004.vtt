@@ -1,0 +1,86 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.210
+Esta questão é da Olimpíada Brasileira de Matemática de dois mil e quatro.
+
+00:00:04.780 --> 00:00:08.730
+O perímetro de um retângulo é cem, e a diagonal mede x.
+
+00:00:08.980 --> 00:00:10.150
+Qual é a área?
+
+00:00:12.780 --> 00:00:14.880
+Chame os lados de a e b.
+
+00:00:14.880 --> 00:00:16.990
+A área é a vezes b.
+
+00:00:17.100 --> 00:00:19.150
+É esse produto que a gente procura.
+
+00:00:21.420 --> 00:00:24.990
+E dá para achar sem descobrir quanto mede cada lado.
+
+00:00:25.400 --> 00:00:27.460
+Comece pelo perímetro.
+
+00:00:27.460 --> 00:00:31.170
+São dois lados a e dois lados b, e tudo soma cem.
+
+00:00:31.220 --> 00:00:33.910
+Então, a mais b é cinquenta.
+
+00:00:35.040 --> 00:00:36.410
+Agora, a diagonal.
+
+00:00:36.560 --> 00:00:39.750
+Ela corta o retângulo em dois triângulos retângulos.
+
+00:00:39.760 --> 00:00:44.470
+Por Pitágoras, a ao quadrado mais b ao quadrado é igual a x ao quadrado.
+
+00:00:45.480 --> 00:00:48.430
+E quem junta essas duas informações?
+
+00:00:49.020 --> 00:00:50.600
+O quadrado da soma.
+
+00:00:50.600 --> 00:00:54.280
+A mais b, tudo ao quadrado, é igual a a ao quadrado,
+
+00:00:54.280 --> 00:00:57.863
+mais b ao quadrado, mais duas vezes a vezes b.
+
+00:00:57.863 --> 00:01:00.830
+Olha o nosso produto aparecendo.
+
+00:01:01.180 --> 00:01:03.810
+No lugar de a mais b, entra o cinquenta.
+
+00:01:03.980 --> 00:01:06.460
+E no lugar de a ao quadrado mais b ao quadrado,
+
+00:01:06.460 --> 00:01:08.404
+entra x ao quadrado.
+
+00:01:08.404 --> 00:01:11.807
+Cinquenta ao quadrado é dois mil e quinhentos.
+
+00:01:11.807 --> 00:01:14.540
+Tire x ao quadrado dos dois lados.
+
+00:01:14.540 --> 00:01:18.886
+Sobra duas vezes a vezes b, igual a dois mil e quinhentos menos x ao
+
+00:01:18.886 --> 00:01:19.630
+quadrado.
+
+00:01:20.420 --> 00:01:22.630
+Falta dividir por dois.
+
+00:01:22.840 --> 00:01:27.250
+A área é mil duzentos e cinquenta, menos x ao quadrado sobre dois.
+
+00:01:28.180 --> 00:01:30.690
+Alternativa C.
+

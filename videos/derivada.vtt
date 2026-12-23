@@ -1,0 +1,68 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.570
+O que é derivada?
+
+00:00:02.360 --> 00:00:04.110
+Olhe este ponto da curva.
+
+00:00:04.440 --> 00:00:06.630
+Qual é a inclinação dela bem aqui?
+
+00:00:07.920 --> 00:00:10.690
+Com um ponto só, não dá para calcular.
+
+00:00:11.000 --> 00:00:13.630
+Então pegue outro, a uma distância h,
+
+00:00:13.680 --> 00:00:16.410
+e ligue os dois com uma reta, a secante.
+
+00:00:16.760 --> 00:00:20.370
+A inclinação dela é Δy sobre Δx:
+
+00:00:20.480 --> 00:00:24.530
+quanto a altura muda, dividido por quanto a gente anda para o lado.
+
+00:00:25.480 --> 00:00:29.270
+Só que essa é a inclinação média entre os dois pontos.
+
+00:00:29.360 --> 00:00:31.570
+Então aproxime o segundo ponto.
+
+00:00:31.780 --> 00:00:34.790
+O h diminui, e a secante vai girando.
+
+00:00:34.880 --> 00:00:38.740
+Chegue mais perto: a curva quase se confunde com a reta.
+
+00:00:38.740 --> 00:00:41.290
+E pelo outro lado?
+
+00:00:41.320 --> 00:00:45.300
+Com h negativo, a secante se aproxima da mesma reta:
+
+00:00:45.300 --> 00:00:46.370
+a tangente.
+
+00:00:47.280 --> 00:00:51.150
+h nunca chega a zero, porque não dá para dividir por zero.
+
+00:00:51.460 --> 00:00:55.410
+O que a gente calcula é o limite, quando h tende a zero.
+
+00:00:55.700 --> 00:01:00.470
+Se ele existe, é a derivada: a inclinação da tangente naquele ponto.
+
+00:01:00.820 --> 00:01:03.370
+E ela muda ao longo da curva.
+
+00:01:03.560 --> 00:01:06.020
+Na subida, a derivada é positiva.
+
+00:01:06.020 --> 00:01:10.230
+No topo, a tangente fica deitada, e a derivada é zero.
+
+00:01:10.420 --> 00:01:12.190
+Na descida, é negativa.
+

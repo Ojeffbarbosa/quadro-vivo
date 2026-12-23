@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quadro Vivo</title>
+<meta name="description" content="Código e instruções para produzir vídeos de matemática com um agente de programação. Veja a folha manuscrita que virou vídeo e os outros vídeos do estudo.">
+<meta name="theme-color" content="#050505">
+<link rel="icon" href="icone.svg" type="image/svg+xml">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo larg">
+  <a class="marca" href="#conteudo"><img src="icone.svg" alt="" width="26" height="26">Quadro Vivo</a>
+  <nav aria-label="Seções"><a href="#videos">Vídeos</a><a href="#etapas">Etapas</a><a href="#instalar">Instalação</a><a href="#artigo">Artigo</a><a data-repo hidden>GitHub</a></nav>
+</header>
+
+<main id="conteudo">
+<section class="larg abre">
+  <div class="titulo">
+    <h1>Esta folha virou este vídeo</h1>
+    <p>Mande o assunto, ou a foto de uma resolução sua, para o Claude Code ou o Codex. Com o Quadro Vivo, ele prepara a explicação, escreve a narração e faz a animação, e você confere tudo antes de o vídeo ficar pronto.</p>
+  </div>
+  <div class="par">
+    <figure>
+      <div class="folha" id="folha"><img src="imagens/folha.jpg" width="1280" height="852" alt="Folha pautada com a resolução à mão. Um retângulo de lados a e b tem diagonal x. De 2(a+b)=100 vem a+b=50 e, por Pitágoras, a²+b²=x². Substituindo em (a+b)², obtém-se ab = 1250 − x²/2, alternativa C."></div>
+      <figcaption>Resolução do professor. Clique em uma linha para ver o trecho no vídeo.</figcaption>
+    </figure>
+    <figure>
+      <video id="obm" controls muted autoplay playsinline preload="metadata" poster="imagens/obm-2004.jpg" aria-label="Vídeo da questão da OBM 2004"><source src="videos/obm-2004.mp4" type="video/mp4"><track kind="captions" srclang="pt-BR" label="Português" src="videos/obm-2004.vtt"></video>
+      <figcaption>OBM 2004, nível 2, primeira fase, questão 8. <button id="som" type="button">Ouvir desde o começo</button></figcaption>
+    </figure>
+  </div>
+  <div class="falas">
+    <div><h2>O pedido</h2><blockquote>Transforme em um vídeo em que apareça o enunciado e siga essa resolução.</blockquote></div>
+    <div><h2>Depois do rascunho</h2><blockquote>Achei poluído, poderia ficar mais organizado. E, quando os números se mexem, os sinais de = e + estão saindo.</blockquote></div>
+  </div>
+  <p class="miudo">Mensagens do professor, resumidas e com a ortografia corrigida.</p>
+</section>
+
+<section class="larg filmes" id="videos">
+  <h2>Mais quatro vídeos</h2>
+  <div class="sala">
+    <video id="tela" controls playsinline preload="none"></video>
+    <div id="lista" role="group" aria-label="Escolher o vídeo"></div>
+  </div>
+  <div id="ficha" aria-live="polite"></div>
+</section>
+
+<section class="larg" id="vertical">
+  <h2>Para ver no celular</h2>
+  <div class="pe">
+    <article>
+      <div class="tel"><video id="derivada" controls playsinline preload="none" poster="imagens/derivada.jpg" aria-label="Vídeo vertical sobre a derivada"><source src="videos/derivada.mp4" type="video/mp4"><track kind="captions" srclang="pt-BR" label="Português" src="videos/derivada.vtt"></video></div>
+      <h3>O que é derivada?</h3>
+      <p>Dois pontos da curva e uma reta ligando os dois. Aproxime um do outro e a reta vai girando até quase virar a tangente. No fim, a tangente passeia pela curva e mostra onde a derivada é positiva, zero e negativa.</p>
+      <dl><dt>Duração</dt><dd>1 min 15 s</dd><dt>Fontes</dt><dd><a href="https://openstax.org/books/calculus-volume-1/pages/3-1-defining-the-derivative">OpenStax, Calculus 1, seção 3.1</a></dd><dd><a href="https://cdnportaldaobmep.impa.br/portaldaobmep/uploads/material_teorico/cawpxegqxn48c.pdf">Ribeiro, Definição de derivada</a></dd><dd><a href="https://doi.org/10.3126/jrdn.v8i1.95085">Kafle, Derivatives Demystified</a></dd></dl>
+    </article>
+    <article>
+      <div class="tel"><video id="impares" controls playsinline preload="none" poster="imagens/impares.jpg" aria-label="Vídeo vertical sobre a soma dos números ímpares"><source src="videos/impares.mp4" type="video/mp4"><track kind="captions" srclang="pt-BR" label="Português" src="videos/impares.vtt"></video></div>
+      <h3>Soma dos ímpares</h3>
+      <p>Some os ímpares em ordem, a partir do 1, e o resultado é sempre um quadrado perfeito. No vídeo, cada ímpar entra como uma camada e o quadrado vai crescendo.</p>
+      <dl><dt>Duração</dt><dd>45 s</dd><dt>Fontes</dt><dd><a href="https://math.libretexts.org/Bookshelves/Applied_Mathematics/Street-Fighting_Mathematics%3A_The_Art_of_Educated_Guessing_and_Opportunistic_Problem_Solving_(Mahajan)/04%3A_Picture_Proofs/4.01%3A_Adding_Odd_Numbers">Mahajan, Street-Fighting Mathematics, 4.1</a></dd><dd><a href="https://www.cut-the-knot.org/Curriculum/Algebra/NSquared.shtml">Cut-the-Knot, Counting Triangles</a></dd><dd><a href="https://repositorio.unb.br/bitstream/10482/43711/1/2022_MarcusVin%c3%adciusGon%c3%a7alvesDutra.pdf">Dutra, dissertação de 2022</a></dd></dl>
+      <h4>O pedido</h4>
+      <blockquote>Quero um vídeo vertical, de 30 a 45 segundos, para divulgação nas redes sociais. O tema é a soma dos primeiros números ímpares, que sempre dá um quadrado perfeito. Mostre com figuras por que isso vale para qualquer quantidade de ímpares, e não só nos exemplos. Com narração, que vou gerar no ElevenLabs.</blockquote>
+    </article>
+  </div>
+</section>
+
+<section class="papel" id="etapas"><div class="larg">
+  <h2>O que você aprova</h2>
+  <table>
+    <thead><tr><th scope="col">Etapa</th><th scope="col">O que você recebe</th><th scope="col">O que dá para mudar</th></tr></thead>
+    <tbody>
+    <tr><th scope="row">Aula</th><td data-l="Você recebe">Duas ou três maneiras de explicar o assunto, com as contas e a origem de cada informação.</td><td data-l="Dá para mudar">O caminho da explicação, a notação, os exemplos e o nível da turma.</td></tr>
+    <tr><th scope="row">Textos</th><td data-l="Você recebe">Todas as frases que aparecem na tela e a narração inteira, antes de gerar a voz.</td><td data-l="Dá para mudar">Qualquer palavra, o tom da fala e o tamanho do texto.</td></tr>
+    <tr><th scope="row">Cenas</th><td data-l="Você recebe">O que vai aparecer e se mexer em cada parte da fala.</td><td data-l="Dá para mudar">As figuras, as cores, o cenário e a ordem.</td></tr>
+    <tr><th scope="row">Quadros</th><td data-l="Você recebe">Imagens da animação pronta e um rascunho do vídeo.</td><td data-l="Dá para mudar">O que estiver poluído, pequeno, rápido demais ou fora do lugar.</td></tr>
+    </tbody>
+  </table>
+  <p class="fim">O vídeo só fica pronto depois do seu ok nas quatro. Se alguma coisa mudar depois disso, o agente mostra de novo.</p>
+</div></section>
+
+<section class="larg instala" id="instalar">
+  <h2>Instalação</h2>
+  <div class="modos">
+    <div>
+      <h3>Pedindo ao agente</h3>
+      <p>Instale o <a href="https://code.claude.com/docs">Claude Code</a> ou o <a href="https://developers.openai.com/codex">Codex</a>, abra uma pasta vazia e envie esta mensagem.</p>
+      <div class="msg"><p id="msg">Baixe o repositório <span id="end">(endereço no GitHub)</span> nesta pasta, leia o AGENTS.md, instale tudo o que faltar, incluindo o Node.js e o FFmpeg, e me mostre um exemplo.</p><button id="copiar" type="button">Copiar</button></div>
+      <p class="miudo">Ele pode pedir que você confirme um comando ou digite a senha do computador. São baixadas algumas centenas de megabytes.</p>
+    </div>
+    <div>
+      <h3>Manualmente</h3>
+      <ol>
+        <li>Instale o <a href="https://nodejs.org">Node.js</a> 22.19 ou mais novo e o <a href="https://ffmpeg.org/download.html">FFmpeg</a>.</li>
+        <li>No GitHub, clique em <b>Code</b> e em <b>Download ZIP</b>, e descompacte. <a data-repo hidden>Ir para o GitHub</a></li>
+        <li>Abra um terminal na pasta e rode <code>npm run configurar</code>.</li>
+        <li>Abra a mesma pasta no Claude Code ou no Codex e peça o vídeo.</li>
+      </ol>
+    </div>
+  </div>
+  <p class="miudo">O agente precisa de internet e, em geral, de assinatura. As cenas são desenhadas em JavaScript, com KaTeX nas fórmulas e Three.js no 3D, e o HyperFrames gera o vídeo.</p>
+</section>
+
+<footer class="larg" id="artigo">
+  <div><h2>Artigo</h2><p>Ainda não publicado. A referência entrará aqui.</p></div>
+  <div><h2>Licença</h2><p>O código usa a licença MIT, que não cobre o enunciado da questão da OBM nem outras obras de terceiros.</p></div>
+  <div><h2>Uso em aula</h2><p>Os vídeos ainda não foram testados com estudantes.</p></div>
+</footer>
+</main>
+<script src="pagina.js"></script>
+</body>
+</html>

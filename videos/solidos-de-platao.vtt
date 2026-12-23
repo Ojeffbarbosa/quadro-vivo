@@ -1,0 +1,74 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.890
+Cinco sólidos, e a lista termina aqui.
+
+00:00:03.620 --> 00:00:05.290
+São os sólidos de Platão.
+
+00:00:05.360 --> 00:00:07.270
+Repara no que eles têm em comum.
+
+00:00:07.420 --> 00:00:10.130
+São convexos, sem nenhuma reentrância.
+
+00:00:10.180 --> 00:00:13.200
+As faces de cada um são polígonos regulares,
+
+00:00:13.200 --> 00:00:14.170
+todos iguais.
+
+00:00:14.300 --> 00:00:18.250
+E em todos os vértices se encontra o mesmo número de faces.
+
+00:00:19.360 --> 00:00:21.880
+Comece com triângulos equiláteros.
+
+00:00:21.880 --> 00:00:24.620
+Três em cada vértice formam o tetraedro,
+
+00:00:24.620 --> 00:00:25.890
+de quatro faces.
+
+00:00:26.560 --> 00:00:29.780
+Com quatro em cada vértice, aparece o octaedro,
+
+00:00:29.780 --> 00:00:30.910
+de oito faces.
+
+00:00:31.040 --> 00:00:34.350
+E com cinco, o icosaedro, de vinte.
+
+00:00:35.300 --> 00:00:37.680
+Agora troque o triângulo pelo quadrado.
+
+00:00:37.680 --> 00:00:40.240
+Três em cada vértice, e você tem o cubo,
+
+00:00:40.240 --> 00:00:41.570
+de seis faces.
+
+00:00:42.000 --> 00:00:45.580
+Com pentágonos regulares, também três em cada vértice,
+
+00:00:45.580 --> 00:00:48.330
+surge o dodecaedro, de doze faces.
+
+00:00:48.640 --> 00:00:50.290
+Será que falta algum?
+
+00:00:51.100 --> 00:00:52.820
+Euclides demonstrou que não.
+
+00:00:52.820 --> 00:00:54.310
+São só estes cinco.
+
+00:00:54.580 --> 00:00:59.400
+Então, quando encontrar um deles, olhe a forma da face e conte quantas
+
+00:00:59.400 --> 00:01:00.940
+se juntam em um vértice.
+
+00:01:00.940 --> 00:01:03.030
+Isso basta para saber qual é.
+
