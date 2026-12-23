@@ -1,0 +1,11 @@
+node_modules/
+.ferramentas/
+saida/
+entregas/
+.env*
+*.log
+__pycache__/
+.DS_Store
+Thumbs.db
+# livro, apostila e fotos que o professor traz: têm direitos autorais
+videos/*/material/

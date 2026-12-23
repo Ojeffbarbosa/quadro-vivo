@@ -1,0 +1,10 @@
+{
+  "titulo": "Título do vídeo",
+  "final": 2,
+  "marcos": [
+    { "nome": "abertura", "t": 0, "dura": 2.4 },
+    { "nome": "ideia", "t": 2.8, "dura": 2, "fala": "trecho exato do narracao.txt" },
+    { "nome": "conta", "t": 5.2, "dura": 1.2 }
+  ],
+  "textos": []
+}

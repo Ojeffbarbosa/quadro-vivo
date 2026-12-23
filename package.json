@@ -1,0 +1,30 @@
+{
+  "name": "quadro-vivo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Animações matemáticas em vídeo, feitas com Claude Code, Codex e outros agentes.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "scripts": {
+    "configurar": "node comandos/configurar.mjs",
+    "novo": "node comandos/novo.mjs",
+    "aprovar": "node comandos/aprovar.mjs",
+    "conferir": "node comandos/conferir.mjs",
+    "quadros": "node comandos/quadros.mjs",
+    "narrar": "node comandos/narrar.mjs",
+    "exportar": "node comandos/exportar.mjs",
+    "previa": "node comandos/previa.mjs",
+    "espelhar": "node comandos/espelhar.mjs",
+    "test": "node comandos/espelhar.mjs --verificar && node --test testes/*.test.mjs"
+  },
+  "dependencies": {
+    "@fontsource/inter": "5.2.8",
+    "esbuild": "0.28.2",
+    "hyperframes": "0.10.63",
+    "katex": "0.19.1",
+    "three": "0.170.0"
+  }
+}

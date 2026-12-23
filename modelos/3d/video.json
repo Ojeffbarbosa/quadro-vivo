@@ -1,0 +1,14 @@
+{
+  "titulo": "Título do vídeo",
+  "final": 2,
+  "horizontal": "topo",
+  "veu": true,
+  "marcos": [
+    { "nome": "abertura", "t": 0, "dura": 1.5 },
+    { "nome": "ideia", "t": 2.5, "dura": 1.5, "fala": "trecho exato do narracao.txt" }
+  ],
+  "textos": [
+    { "de": "abertura", "ate": "ideia", "texto": "Pergunta do vídeo?", "estilo": "titulo" },
+    { "de": "ideia", "texto": "Primeira ideia, com $x^2$ se precisar." }
+  ]
+}

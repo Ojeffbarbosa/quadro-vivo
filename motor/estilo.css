@@ -1,0 +1,36 @@
+@font-face{font-family:Quadro;font-weight:800;src:url(fontes/texto.woff2) format("woff2")}
+*{box-sizing:border-box}
+#root{--fundo:#10151c;--texto:#f3f0e7;--veu:#0b1016;--tam:1;position:relative;overflow:hidden;background:var(--fundo);color:var(--texto);font-family:Quadro,sans-serif}
+body{margin:0;background:#10151c}
+#fundo,#frente,#veu,.mundo,.desenho{position:absolute;inset:0;width:100%;height:100%;display:block}
+.desenho text{text-anchor:middle;dominant-baseline:central}.desenho .num{font-family:KaTeX_Main,serif}.desenho .mat{font-family:KaTeX_Math,serif;font-style:italic}
+.texto{position:absolute;margin:0;opacity:0;display:flex;flex-wrap:wrap;justify-content:center;align-content:center;column-gap:.23em;font-weight:800;line-height:1.1;letter-spacing:-.035em}
+.texto.vivo{opacity:1;font-family:KaTeX_Main,serif;font-weight:400;column-gap:.22em;white-space:nowrap;flex-wrap:nowrap;align-items:center;letter-spacing:0}
+.pal{display:inline-block}.texto .katex{font-size:1.06em;letter-spacing:0}
+.formula{font-weight:400;white-space:nowrap}
+/* Contas e fórmulas não quebram linha: o min() impede que passem da caixa. */
+/* As caixas do vertical ficam na área que os aplicativos de vídeo curto deixam livre. */
+.vertical .topo{left:125px;top:308px;width:740px;height:228px;font-size:calc(62px*var(--tam))}.vertical .topo.titulo{font-size:calc(68px*var(--tam))}
+.vertical .conta{left:110px;top:1110px;width:740px;height:120px;font-size:min(calc(58px*var(--tam)),62px)}.vertical .formula{font-size:min(calc(74px*var(--tam)),82px)}
+.horizontal .topo{left:260px;top:56px;width:1400px;height:130px;font-size:calc(60px*var(--tam))}.horizontal .topo.titulo{font-size:calc(68px*var(--tam))}
+.horizontal .conta{left:260px;top:900px;width:1400px;height:120px;font-size:calc(66px*var(--tam))}.horizontal .formula{font-size:calc(96px*var(--tam))}
+/* "horizontal": "lado" no video.json: desenho à esquerda, texto à direita */
+.horizontal.lado .texto{justify-content:flex-start}
+.horizontal.lado .topo{left:1130px;top:270px;width:690px;height:340px;font-size:calc(58px*var(--tam))}.horizontal.lado .topo.titulo{font-size:calc(76px*var(--tam))}
+.horizontal.lado .conta{left:1130px;top:660px;width:690px;height:140px;font-size:min(calc(64px*var(--tam)),68px)}.horizontal.lado .formula{font-size:min(calc(72px*var(--tam)),80px)}
+/* escurece o topo atrás do texto quando a cena é cheia (3D) */
+.veu.vertical #veu{background:linear-gradient(color-mix(in srgb,var(--veu) 90%,transparent) 0,color-mix(in srgb,var(--veu) 68%,transparent) 20%,transparent 30%),radial-gradient(ellipse at 50% 50%,transparent 55%,color-mix(in srgb,var(--veu) 50%,transparent))}
+.veu.horizontal #veu{background:linear-gradient(color-mix(in srgb,var(--veu) 90%,transparent) 0,color-mix(in srgb,var(--veu) 62%,transparent) 14%,transparent 24%),radial-gradient(ellipse at 50% 55%,transparent 60%,color-mix(in srgb,var(--veu) 50%,transparent))}
+.legenda{position:absolute;margin:0;text-align:center;font-weight:800;letter-spacing:-.02em;text-shadow:0 0 14px var(--veu),0 0 5px var(--veu)}
+.vertical .legenda{left:125px;width:740px;top:1140px;font-size:calc(48px*var(--tam))}.horizontal .legenda{left:260px;width:1400px;top:970px;font-size:calc(46px*var(--tam))}
+.assinatura{position:absolute;margin:0;font-weight:800;letter-spacing:-.01em;opacity:.8;text-shadow:0 0 10px var(--veu)}
+.horizontal .assinatura{right:60px;bottom:44px;font-size:30px}.vertical .assinatura{left:125px;width:740px;top:252px;text-align:center;font-size:32px}
+/* ressalva curta: "medidas arredondadas", "figura fora de escala" */
+.texto.nota{letter-spacing:-.01em}.vertical .nota{left:110px;top:1212px;width:740px;height:40px;font-size:30px}.horizontal .nota{left:260px;top:1010px;width:1400px;height:44px;font-size:32px}.horizontal.lado .nota{left:1130px;top:800px;width:690px;height:44px;font-size:30px}
+/* etiquetas presas ao 3D: `bola` é uma letra em um disco; `placa`, uma fórmula com fundo */
+.etiqueta{position:absolute;transform:translate(-50%,-50%);font-size:46px;line-height:1;white-space:nowrap;opacity:0}
+.etiqueta.bola{width:58px;height:58px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:44px;box-shadow:0 3px 10px #0006}
+.etiqueta.placa{padding:12px 26px;border-radius:16px;background:color-mix(in srgb,var(--veu) 78%,transparent);font-size:58px}
+/* rótulo do plano: um halo da cor do fundo o separa das linhas; `viva` é a fórmula que se transforma */
+.etiqueta.contorno{text-shadow:0 0 6px var(--fundo),0 0 6px var(--fundo),0 0 12px var(--fundo)}
+.viva{position:absolute;transform:translate(-50%,-50%);white-space:nowrap;line-height:1.2;text-shadow:0 0 14px var(--fundo),0 0 14px var(--fundo)}.viva .parte,.viva .sinal{display:inline-block}
